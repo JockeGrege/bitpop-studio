@@ -10,7 +10,7 @@ A standalone music editor in a single HTML file for creating chiptune and bitpop
 
 ### Getting started
 
-1. Open the latest version of the HTML file in a modern browser on your MacBook.
+1. Open [Bitpop Studio](https://jockegrege.github.io/bitpop-studio/) in a modern browser. The address always shows the latest version. To run it offline, download `index.html` and open it in your browser.
 2. Press Spela (Play) and lower the volume if needed.
 3. Click in the grid to add notes or drum hits. Click a note again to move it up the scale, or drag it up or down to change the pitch. Hold Shift while dragging to move one octave at a time. During playback you hear the change directly in the music. On a Mac, hold Cmd and drag to copy a note or drum hit to another cell, or hold Ctrl and drag to move it. On other computers, Ctrl and drag copies. Right-click to remove it.
 4. Edit the tracks' sound and effects for the selected bar. Add external sounds from Ljudbank (Sound Bank) if you like.
@@ -99,7 +99,7 @@ En fristående musikeditor i en enda HTML-fil för att skapa chiptune och bitpop
 
 ### Kom igång
 
-1. Öppna den senaste versionen av HTML-filen i en modern webbläsare på din MacBook.
+1. Öppna [Bitpop Studio](https://jockegrege.github.io/bitpop-studio/) i en modern webbläsare. Adressen visar alltid den senaste versionen. Vill du köra utan internet laddar du ner `index.html` och öppnar den i webbläsaren.
 2. Tryck på Spela och sänk vid behov volymen.
 3. Klicka i rutnätet för att lägga till toner eller trumslag. Klicka på en ton igen för att gå uppåt i skalan, eller dra den uppåt eller nedåt för att ändra tonhöjd. Håll Skift medan du drar för att ändra en oktav i taget. Under uppspelning hör du ändringen direkt i musiken. På Mac håller du Cmd och drar för att kopiera en ton eller ett trumslag till en annan ruta, eller Ctrl och drar för att flytta. På andra datorer kopierar Ctrl och dra. Högerklicka för att ta bort.
 4. Redigera spårens ljud och effekter för den valda takten. Lägg till externa ljud från Ljudbank om du vill.
