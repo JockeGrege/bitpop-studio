@@ -12,14 +12,19 @@ A standalone music editor in a single HTML file for creating chiptune and bitpop
 
 1. Open the latest version of the HTML file in a modern browser on your MacBook.
 2. Press Spela (Play) and lower the volume if needed.
-3. Click in the grid to add notes or drum hits. Right-click to remove a note. Hold and drag up or down to change the pitch.
+3. Click in the grid to add notes or drum hits. Click a note again to move it up the scale, or drag it up or down to change the pitch. Hold Shift while dragging to move one octave at a time. During playback you hear the change directly in the music. On a Mac, hold Cmd and drag to copy a note or drum hit to another cell, or hold Ctrl and drag to move it. On other computers, Ctrl and drag copies. Right-click to remove it.
 4. Edit the tracks' sound and effects for the selected bar. Add external sounds from Ljudbank (Sound Bank) if you like.
-5. Save the project as JSON to continue editing later. Export the audio when it is finished.
+5. Save the project as JSON to continue editing later. The file name gets a date and time, so earlier saves are kept. Export the audio when it is finished.
 
 ### Features
 
 - Four tracks for melody, bass, kick and snare, with tempo, solo, mute and playback.
-- Arrange, name, copy, move and repeat bars.
+- Arpeggio per note: major, minor, fifth, octave, sus4, seventh and dim. Hold Cmd + Option (Ctrl + Alt on other computers) and drag a note up or down.
+- Tone steps for clicking and dragging: semitone, minor third, major third, fifth or the next note in the C minor scale.
+- Movable boxes: drag the handle at the top of a box to pull it loose, and put one or all of them back with a click.
+- Arrange, name, copy, move and repeat bars. Mark several bars to change their sound and effects together.
+- Plus and minus buttons on every slider for changes of one step.
+- Right-click a track name to copy all its notes and paste them into another bar.
 - Built-in waveforms, volume and note length, echo, reverb, bitcrush and softness.
 - Separate effects per track and bar, plus effects for the whole song.
 - Stack external sound layers with their own settings and turn them on or off.
@@ -27,7 +32,7 @@ A standalone music editor in a single HTML file for creating chiptune and bitpop
 - Three colour themes and your own saved colours.
 - Project files, local autosave and recovery. Also save a project file as a backup, since browser storage can be cleared.
 - Export to WAV, MP3 and XM. Use WAV for game engines such as Godot, and check the loop point in the game.
-- Confirmation before destructive changes.
+- Undo (Cmd/Ctrl + Z) and redo (Cmd/Ctrl + Y), and confirmation before larger destructive changes such as clearing a bar or replacing the project.
 
 ### Sound packs and websites
 
@@ -96,14 +101,19 @@ En fristående musikeditor i en enda HTML-fil för att skapa chiptune och bitpop
 
 1. Öppna den senaste versionen av HTML-filen i en modern webbläsare på din MacBook.
 2. Tryck på Spela och sänk vid behov volymen.
-3. Klicka i rutnätet för att lägga till toner eller trumslag. Högerklicka för att ta bort en ton. Håll inne och dra uppåt eller nedåt för att ändra tonhöjd.
+3. Klicka i rutnätet för att lägga till toner eller trumslag. Klicka på en ton igen för att gå uppåt i skalan, eller dra den uppåt eller nedåt för att ändra tonhöjd. Håll Skift medan du drar för att ändra en oktav i taget. Under uppspelning hör du ändringen direkt i musiken. På Mac håller du Cmd och drar för att kopiera en ton eller ett trumslag till en annan ruta, eller Ctrl och drar för att flytta. På andra datorer kopierar Ctrl och dra. Högerklicka för att ta bort.
 4. Redigera spårens ljud och effekter för den valda takten. Lägg till externa ljud från Ljudbank om du vill.
-5. Spara projektet som JSON för fortsatt redigering. Exportera ljudet när det är klart.
+5. Spara projektet som JSON för fortsatt redigering. Filnamnet får datum och tid, så att tidigare sparade filer finns kvar. Exportera ljudet när det är klart.
 
 ### Funktioner
 
 - Fyra spår för melodi, bas, kick och virvel, med tempo, solo, mute och uppspelning.
-- Arrangera, namnge, kopiera, flytta och upprepa takter.
+- Arpeggio per ton: dur, moll, kvint, oktav, sus4, sept och dim. Håll Cmd + Option (Ctrl + Alt på andra datorer) och dra en ton uppåt eller nedåt.
+- Tonsteg för klick och drag: halvton, moll-ters, dur-ters, kvint eller nästa ton i C-mollskalan.
+- Flyttbara rutor: dra i handtaget överst på en ruta för att lossa den, och sätt tillbaka en eller alla med ett klick.
+- Arrangera, namnge, kopiera, flytta och upprepa takter. Markera flera takter för att ändra deras ljud och effekter samtidigt.
+- Plus- och minusknappar på alla reglage för ändringar ett steg i taget.
+- Högerklicka på ett spårnamn för att kopiera alla dess toner och klistra in dem i en annan takt.
 - Inbyggda vågformer, volym och tonlängd, eko, rumsklang, bitkross och mjukhet.
 - Separata effekter per spår och takt samt effekter för hela låten.
 - Stapla externa ljudlager med egna inställningar och aktivera eller avaktivera dem.
@@ -111,7 +121,7 @@ En fristående musikeditor i en enda HTML-fil för att skapa chiptune och bitpop
 - Tre färgteman och egna sparade färger.
 - Projektfiler, lokalt autosparande och återställning. Spara även en projektfil som säkerhetskopia eftersom webbläsarens lagring kan rensas.
 - Export till WAV, MP3 och XM. Använd WAV för spelmotorer som Godot och kontrollera loopskarven i spelet.
-- Bekräftelse före destruktiva ändringar.
+- Ångra (Cmd/Ctrl + Z) och gör om (Cmd/Ctrl + Y), samt bekräftelse före större destruktiva ändringar, till exempel att tömma en takt eller ersätta projektet.
 
 ### Ljudpaket och webbplatser
 
