@@ -82,6 +82,12 @@ Thomas "Sol" Sunhede created Syntax Error within the radio programme Frank. The 
 
 Bitpop Studio is an independent hobby project and is not affiliated with the programs, websites or radio programme mentioned.
 
+### Licence
+
+Bitpop Studio is released under the [MIT License](LICENSE). Bundled libraries and icons keep their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+Music you make with Bitpop Studio belongs to you. If you use sounds from external packs, the licences of those packs still apply.
+
 ## Svenska
 
 En fristående musikeditor i en enda HTML-fil för att skapa chiptune och bitpop till egna spel. Editorn använder ett visuellt trackerrutnät där du placerar toner och trumslag, bygger takter och formar ljudet direkt i webbläsaren.
@@ -159,3 +165,9 @@ Thomas ”Sol” Sunhede skapade Syntax Error inom radioprogrammet Frank. Det f�
 - [Ableton Learning Music](https://learningmusic.ableton.com/)
 
 Bitpop Studio är ett fristående hobbyprojekt och är inte anslutet till de nämnda programmen, webbplatserna eller radioprogrammet.
+
+### Licens
+
+Bitpop Studio är släppt under [MIT-licensen](LICENSE). Inbyggda bibliotek och ikoner har kvar sina egna licenser, som finns i [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+Musik som du skapar med Bitpop Studio tillhör dig. Om du använder ljud från externa paket gäller fortfarande paketens licenser.
