@@ -2,6 +2,8 @@
 
 [English](#english) | [Svenska](#svenska)
 
+**[Open Bitpop Studio / Öppna Bitpop Studio](https://jockegrege.github.io/bitpop-studio/)**
+
 ## English
 
 A standalone music editor in a single HTML file for creating chiptune and bitpop for your own games. The editor uses a visual tracker grid where you place notes and drum hits, build bars and shape the sound directly in the browser.
