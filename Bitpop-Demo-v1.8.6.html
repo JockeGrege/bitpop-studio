@@ -163,7 +163,7 @@ body.tuning,body.tuning *{cursor:ns-resize!important;user-select:none}
 #acceptAction{background:#ffada4;color:#37100e;border-color:transparent}
 #acceptAction:hover{background:#ff9489}
 </style><style id="customStyle"></style>
-<body><header><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg></div><div class="brand"><strong>Bitpop<span> Studio</span></strong><small id="version">v1.8.5</small></div><div class="sep"></div><div class="project"><input id="title" maxlength="42" aria-label="Projektnamn" title="Klicka för att döpa om projektet"><span id="saved" role="status">Autosparning aktiv</span></div>
+<body><header><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg></div><div class="brand"><strong>Bitpop<span> Studio</span></strong><small id="version">v1.8.6</small></div><div class="sep"></div><div class="project"><input id="title" maxlength="42" aria-label="Projektnamn" title="Klicka för att döpa om projektet"><span id="saved" role="status">Autosparning aktiv</span></div>
 <button class="push" id="themes" title="Spela Demo" aria-label="Spela Demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="16" rx="3" ry="2.5"/></svg><span>Demo</span></button>
 <button id="palette" title="Tema" aria-label="Tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 1 0 0 20c4 0 0-5 4-5h2c6 0 6-15-6-15Z"/><circle cx="7" cy="11" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="8" r="1"/></svg><span>Tema</span></button><button class="ghost" id="help" title="Hjälp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/><path d="M12 17h.01"/></svg><span>Guide</span></button><button id="files" title="Projekt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg><span>Projekt</span></button><button class="go" id="export" title="Exportera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg><span>Exportera</span></button></header>
 <main><div class="panel row transport"><button class="go" id="play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg> Spela</button><div class="row tempo"><button id="minus" class="ghost" title="Sänk tempot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button><div><input id="tempo" type="number" min="50" max="220" aria-label="Tempo i BPM"><small>BPM</small></div><button id="plus" class="ghost" title="Höj tempot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button></div><div class="sep"></div><div class="time"><span id="time">00:00</span><small id="duration"></small></div><canvas id="wave" width="1200" height="96" title="Klicka för att spela härifrån"></canvas>
@@ -210,7 +210,7 @@ body.tuning,body.tuning *{cursor:ns-resize!important;user-select:none}
 <label><input type="checkbox" id="everyBar">Använd på samma spår i alla takter</label>
 <button id="applySound" class="go"></button>
 <small id="bankStatus" role="status">Ljudbanken sparas lokalt i webbläsaren om lagring tillåts. Använda ljud följer med i projektfilen.</small>
-<details><summary>Format, paket och länkar</summary><p>Välj WAV eller MP3 upp till 15 sekunder. FLAC, OGG, M4A och AIFF beror på webbläsaren. Alla ljud blir mono. Ställ in grundtonen som ljudet spelades in på. För AKWF och liknande syntvågor väljer du En vågcykel och C-4.</p><p>XI 1.02 och XM 1.04 läser in samplingar, tangentfördelning och loopar. MOD med 31 instrument ger separata samplingar. Originalets notmönster, effekter och volymkurvor importeras inte. Längd styr hur länge ljudet spelas, upp till två sekunder.</p><p>ZIP eller flera filer. Upp till 20 000 ljud i banken. Högst 256 MB per import och 24 MB per ljudfil i ZIP. Välj paket och mapp eller sök på namn. Ljudfiler avkodas när de väljs. Lokal lagring hör till webbläsaren och kan försvinna om du rensar webbplatsdata. Behåll originalpaketen som säkerhetskopia. Använd ljud du har rätt att använda.</p><p><a href="https://milkytracker.org/downloads/" target="_blank" rel="noopener">MilkyTracker</a> · <a href="https://www.adventurekid.se/akrt/waveforms/adventure-kid-waveforms/" target="_blank" rel="noopener">Adventure Kid</a> · <a href="https://freewavesamples.com/" target="_blank" rel="noopener">Free Wave Samples</a></p></details>
+<details><summary>Format, paket och länkar</summary><p>Välj WAV eller MP3. Längden begränsas av minnesbudgeten, inte av ett fast antal sekunder. FLAC, OGG, M4A och AIFF beror på webbläsaren. Alla ljud blir mono. Ställ in grundtonen som ljudet spelades in på. För AKWF och liknande syntvågor väljer du En vågcykel och C-4.</p><p>XI 1.02 och XM 1.04 läser in samplingar, tangentfördelning och loopar. MOD med 31 instrument ger separata samplingar. Originalets notmönster, effekter och volymkurvor importeras inte. Längd styr tonens varaktighet. Externa ljud kan spelas till nästa ton eller taktens slut.</p><p>ZIP eller flera filer. Upp till 20 000 ljud i banken. Högst 256 MiB per import och 64 MiB per ljudfil. Avkodat mono-ljud får ta högst 64 MiB. Förhandslyssning spelar högst 10 sekunder. Välj paket och mapp eller sök på namn. Ljudfiler avkodas när de väljs. Lokal lagring hör till webbläsaren och kan försvinna om du rensar webbplatsdata. Behåll originalpaketen som säkerhetskopia. Använd ljud du har rätt att använda.</p><p><a href="https://milkytracker.org/downloads/" target="_blank" rel="noopener">MilkyTracker</a> · <a href="https://www.adventurekid.se/akrt/waveforms/adventure-kid-waveforms/" target="_blank" rel="noopener">Adventure Kid</a> · <a href="https://freewavesamples.com/" target="_blank" rel="noopener">Free Wave Samples</a></p></details>
 </div>
 <script id="zipCode">/*MIT License
 
@@ -323,7 +323,8 @@ function sampleVoice(i,n,t,rate,limit,asset=library.get(t.sample)){
  const z=asset.zones[asset.keys[n-1]]||asset.zones[0],x=z.pcm
  const start=t.cycle?0:z.start,end=t.cycle?x.length:z.end,loop=end>start+1
  const speed=(t.cycle?x.length*261.625565:z.rate)*2**((n-t.root)/12)/rate
- const cap=Math.min(limit,Math.round(rate*(.03+1.97*(t.decay/100)**1.5))),len=loop?cap:Math.min(cap,Math.ceil(x.length/speed))
+ const natural=loop?rate*2:Math.ceil(x.length/speed)
+ const cap=Math.min(limit,Math.max(1,Math.round(natural*(t.decay/100)**1.5))),len=Math.min(cap,natural)
  const out=new Float32Array(len),span=end-start
  function read(j){
  if(loop&&j>=end){
@@ -383,12 +384,18 @@ function tracker(u,type,base){
  return result
 }
 let decoder
+// Limits apply to memory and file size, not to a fixed duration.
+const MAX_FILE_BYTES=64*1024*1024, MAX_MONO_BYTES=64*1024*1024,
+ MAX_DECODE_BYTES=256*1024*1024, CACHE_BYTES=128*1024*1024, PREVIEW_SECONDS=10
 async function readSound(bytes,name){
+ if(bytes.byteLength>MAX_FILE_BYTES)throw Error('Ljudfilen är större än 64 MiB')
  let type=name.split('.').pop().toUpperCase(),base=name.split('/').pop().replace(/\.[^.]+$/,'')
  if(['XI','XM','MOD'].includes(type))return tracker(bytes,type,base)
  decoder??=new OfflineAudioContext(1,1,44100)
  let sound=await decoder.decodeAudioData(bytes.slice().buffer)
- if(sound.duration>15||!sound.length)throw Error('Välj ett ljud på högst 15 sekunder')
+ if(!sound.length)throw Error('Ljudfilen är tom')
+ if(sound.length*2>MAX_MONO_BYTES||sound.length*sound.numberOfChannels*4>MAX_DECODE_BYTES)
+  throw Error('Ljudet överskrider minnesgränsen. Korta filen eller sänk samplingsfrekvensen.')
  let pcm=new Int16Array(sound.length),channels=Array.from({length:sound.numberOfChannels},(_,j)=>sound.getChannelData(j))
  for(let i=0;i<pcm.length;i++){let sum=0;for(let ch of channels)sum+=ch[i];pcm[i]=Math.round(32767*clamp(sum/channels.length,-1,1))}
  let cycle=/^akwf/i.test(base)||pcm.length<1000&&sound.duration<.022
@@ -424,10 +431,13 @@ async function loadLibrary(){
 }
 function trimCache(){
  const used=new Set(p.sounds.flatMap(bank=>bank.flatMap(t=>(t.layers||[]).map(l=>l.sample))))
+ let bytes=0
+ const weight=a=>(a.zones||[]).reduce((sum,z)=>sum+(z.pcm?.byteLength||0),0)
+ for(const a of decoded.values())bytes+=weight(a)
  for(const [id,a] of decoded){
- if(decoded.size<=36)break
+ if(decoded.size<=36&&bytes<=CACHE_BYTES)break
  if(used.has(id)||chosenSound===id)continue
- decoded.delete(id);a.zones=null
+ bytes-=weight(a);decoded.delete(id);a.zones=null
  }}
 async function ensureSound(id){
  const a=library.get(id);if(!a)throw Error('Ljudet saknas')
@@ -445,14 +455,14 @@ async function ensureSound(id){
 }
 async function ready(id){
  try{await ensureSound(id);return true}
- catch{const msg='Kunde inte spela '+library.get(id)?.name+'. Kontrollera format och längd (max 15 s).';$('bankStatus').textContent=msg;toast(msg);return false}
+ catch{const msg='Kunde inte spela '+library.get(id)?.name+'. Kontrollera format och minnesgräns (64 MiB mono).';$('bankStatus').textContent=msg;toast(msg);return false}
 }
 function progress(n,label){$('importState').hidden=false;$('meter').value=n;$('importText').textContent=label}
 function unzipInput(data){
  let files=0,bytes=0,over=false
  const result=fflate.unzipSync(data,{filter:f=>{
  if(!matchSound(f.name))return false
- if(++files>20000||f.originalSize>24*1048576||bytes+f.originalSize>256*1048576){over=true;return false}
+ if(++files>20000||f.originalSize>64*1048576||bytes+f.originalSize>256*1048576){over=true;return false}
  bytes+=f.originalSize;return true}})
  return {result,over}
 }
@@ -497,7 +507,7 @@ function chooseImport(rows,title,info){
  const asset=payload.zones?payload:(await readSound(payload,a.path))[0]
  if(!dlg.open||token!==serial)return
  const patch={cycle:!!asset.cycle,root:guessRoot(a),decay:100}
- let pcm=sampleVoice(0,49,patch,R,R*2,asset)
+ let pcm=sampleVoice(0,49,patch,R,R*PREVIEW_SECONDS,asset)
  for(let j=0;j<pcm.length;j++)pcm[j]*=.32
  previewNode=node(pcm,false)
  $('pickStatus').textContent='▶ '+a.pack+' / '+a.name
@@ -562,7 +572,7 @@ async function importFiles(files){
  batch=[]
  }
  async function index(data,path,pack){
- if(++attempts>maxFiles||totalBytes+data.byteLength>256*MB){limited=true;return}
+ if(++attempts>maxFiles||data.byteLength>MAX_FILE_BYTES||totalBytes+data.byteLength>256*MB){limited=true;return}
  totalBytes+=data.byteLength
  const split=path.split('/'),filename=split.pop(),folder=split.join('/'),type=filename.split('.').pop().toUpperCase()
  let fingerprint=2166136261
@@ -699,7 +709,7 @@ async function chooseSound(id,listen){
  trimCache()
 }
 function soundPatch(){return {sample:chosenSound,cycle:$('waveCycle').checked,root:+$('baseNote').value}}
-function audition(){if(!library.get(chosenSound)?.zones)return;audio();previewNode?.stop();let v=sampleVoice(c,brush[c],{...soundPatch(),decay:100},R,R*2);for(let i=0;i<v.length;i++)v[i]*=.38;previewNode=node(v,false)}
+function audition(){if(!library.get(chosenSound)?.zones)return;audio();previewNode?.stop();let v=sampleVoice(c,brush[c],{...soundPatch(),decay:100},R,R*PREVIEW_SECONDS);for(let i=0;i<v.length;i++)v[i]*=.38;previewNode=node(v,false)}
 const folds=new Map(),searches=new Map()
 function layerId(){return Date.now().toString(36)+'_'+Math.random().toString(36).slice(2)}
 function makeLayer(opts){return {id:layerId(),level:100,on:true,fx:plainFX(),...opts}}
@@ -798,7 +808,7 @@ function layerControls(card,layer){
 }
 function hearLayer(layer){
  audio();previewNode?.stop()
- const wave=sampleVoice(c,brush[c],{...layer,decay:track().decay},R,R*2)
+ const wave=sampleVoice(c,brush[c],{...layer,decay:track().decay},R,R*PREVIEW_SECONDS)
  let pcm=new Float32Array(wave.length+(fxCount(layer.fx)?Math.round(R*1.6):0))
  pcm.set(wave);processFX(pcm,layer.fx,R*15/p.tempo)
  for(let i=0;i<pcm.length;i++)pcm[i]*=.38*layer.level/100
@@ -1132,8 +1142,9 @@ function mixTrack(t,i,hits,L,step){
  function place(layer){
   const dst=layer?new Float32Array(L):a,cache={}
   hits.forEach(([start,n],j)=>{
-   const wave=cache[n]??=(layer?sampleVoice(i,n,{...layer,decay:t.decay},R,R*2):builtin(i,n,t))
-   const size=Math.min(wave.length,(hits[j+1]?.[0]??L)-start)
+   const room=Math.max(0,(hits[j+1]?.[0]??L)-start)
+   const wave=layer?sampleVoice(i,n,{...layer,decay:t.decay},R,room):(cache[n]??=builtin(i,n,t))
+   const size=Math.min(wave.length,room)
    for(let z=0;z<size;z++)dst[z+start]=wave[z]*Math.min(1,(size-z)/160)
   })
   if(layer){

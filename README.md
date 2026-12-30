@@ -44,11 +44,15 @@ The effect packs are available from the websites below. They are not included in
 
 | Type | Formats |
 | --- | --- |
-| Audio files (up to 15 seconds each) | WAV (`.wav`, `.wave`), MP3, OGG, FLAC, AIFF (`.aif`, `.aiff`), M4A |
+| Audio files (up to 64 MiB each) | WAV (`.wav`, `.wave`), MP3, OGG, FLAC, AIFF (`.aif`, `.aiff`), M4A |
 | Tracker instruments and modules | XI, XM, MOD |
 | Archives | ZIP containing any of the formats above |
 
 Support for some audio formats, such as OGG, AIFF and M4A, depends on your browser. WAV is the safest choice.
+
+There is no fixed time limit for sounds. Length is limited by memory: a compressed file such as MP3 can be under 64 MiB and still be too large once decoded. If that happens, shorten the file or lower its sample rate. A ZIP archive can be up to 256 MiB, both packed and unpacked.
+
+**Long sounds:** a sound plays until the next note on the same track or the end of the bar. Continuous playback across several bars is not supported yet. Previews play up to 10 seconds.
 
 #### Importing a pack
 
@@ -118,11 +122,15 @@ Effektpaketen finns på webbplatserna nedan. De ingår inte i det här repot; i 
 
 | Typ | Format |
 | --- | --- |
-| Ljudfiler (högst 15 sekunder per ljud) | WAV (`.wav`, `.wave`), MP3, OGG, FLAC, AIFF (`.aif`, `.aiff`), M4A |
+| Ljudfiler (högst 64 MiB per fil) | WAV (`.wav`, `.wave`), MP3, OGG, FLAC, AIFF (`.aif`, `.aiff`), M4A |
 | Trackerinstrument och moduler | XI, XM, MOD |
 | Arkiv | ZIP som innehåller något av formaten ovan |
 
 Stödet för vissa ljudformat, till exempel OGG, AIFF och M4A, beror på webbläsaren. WAV är det säkraste valet.
+
+Det finns ingen fast tidsgräns för ljud. Längden begränsas av minnet: en komprimerad fil, till exempel MP3, kan vara mindre än 64 MiB och ändå bli för stor när den avkodas. Korta i så fall filen eller sänk samplingsfrekvensen. Ett ZIP-arkiv får vara högst 256 MiB, både packat och uppackat.
+
+**Långa ljud:** ett ljud spelas till nästa ton på samma spår eller till taktens slut. Sammanhängande uppspelning över flera takter stöds inte ännu. Provlyssning spelar upp till 10 sekunder.
 
 #### Importera ett paket
 
