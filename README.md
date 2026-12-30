@@ -29,6 +29,8 @@ A standalone music editor in a single HTML file for creating chiptune and bitpop
 
 ### Sound packs and websites
 
+The effect packs are available from the websites below. They are not included in this repository; in the local project they are kept in the `Effektpaket/` folder, which Git ignores. Download the packs you want and, if you like, collect them in a folder with the same name.
+
 | Website | What you will find |
 | --- | --- |
 | [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/adventure-kid-waveforms/) | AKWF, a large collection of short single-cycle waveforms for synth sounds. The chip and oscillator files are a good place to start. |
@@ -36,10 +38,20 @@ A standalone music editor in a single HTML file for creating chiptune and bitpop
 | [MilkyTracker Downloads](https://milkytracker.org/downloads/) | Instruments and sample packs for trackers, including milkypack01 in XM format. |
 | [Free Wave Samples](https://freewavesamples.com/) | Recorded instruments and synths in WAV format. Check the terms of use for each sound. |
 
+#### Supported import formats
+
+| Type | Formats |
+| --- | --- |
+| Audio files (up to 15 seconds each) | WAV (`.wav`, `.wave`), MP3, OGG, FLAC, AIFF (`.aif`, `.aiff`), M4A |
+| Tracker instruments and modules | XI, XM, MOD |
+| Archives | ZIP containing any of the formats above |
+
+Support for some audio formats, such as OGG, AIFF and M4A, depends on your browser. WAV is the safest choice.
+
 #### Importing a pack
 
 1. Download the pack from its original website.
-2. Open Ljudbank (Sound Bank) and choose Importera ljud eller ZIP (Import sounds or ZIP), or drag the file to the import area.
+2. Open Ljudbank (Sound Bank) and choose Importera effektpaket (Import effect packs), or drag the file to the import area.
 3. Search for the sound, preview it and select the sounds you want to add.
 4. Choose a track and bar and add the sound. Collapse or expand the layer to change its effects.
 
@@ -91,6 +103,8 @@ En fristående musikeditor i en enda HTML-fil för att skapa chiptune och bitpop
 
 ### Ljudpaket och webbplatser
 
+Effektpaketen finns på webbplatserna nedan. De ingår inte i det här repot; i det lokala projektet ligger de i mappen `Effektpaket/`, som ignoreras av Git. Ladda ner de paket du vill ha och samla dem gärna i en mapp med samma namn.
+
 | Webbplats | Vad du hittar |
 | --- | --- |
 | [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/adventure-kid-waveforms/) | AKWF, en stor samling korta enperiodiga vågformer för syntljud. Börja gärna med chip- eller oscillatorfilerna. |
@@ -98,10 +112,20 @@ En fristående musikeditor i en enda HTML-fil för att skapa chiptune och bitpop
 | [MilkyTracker Downloads](https://milkytracker.org/downloads/) | Instrument och samplepaket för trackers, bland annat milkypack01 i XM-format. |
 | [Free Wave Samples](https://freewavesamples.com/) | Inspelade instrument och syntar i WAV-format. Kontrollera användningsvillkoren för varje ljud. |
 
+#### Format som kan importeras
+
+| Typ | Format |
+| --- | --- |
+| Ljudfiler (högst 15 sekunder per ljud) | WAV (`.wav`, `.wave`), MP3, OGG, FLAC, AIFF (`.aif`, `.aiff`), M4A |
+| Trackerinstrument och moduler | XI, XM, MOD |
+| Arkiv | ZIP som innehåller något av formaten ovan |
+
+Stödet för vissa ljudformat, till exempel OGG, AIFF och M4A, beror på webbläsaren. WAV är det säkraste valet.
+
 #### Importera ett paket
 
 1. Ladda ner paketet från dess ursprungliga webbplats.
-2. Öppna Ljudbank och välj Importera ljud eller ZIP, eller dra filen till importområdet.
+2. Öppna Ljudbank och välj Importera effektpaket, eller dra filen till importområdet.
 3. Sök efter ljudet, provlyssna och markera de ljud du vill lägga till.
 4. Välj spår och takt och lägg till ljudet. Fäll ihop eller expandera lagret för att ändra dess effekter.
 
