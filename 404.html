@@ -6,12 +6,14 @@
 <title>Bitpop Studio</title>
 <style>body{background:#0e111d;color:#dce1f6;font:16px system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;text-align:center}a{color:#78f3cd}</style>
 </head>
-<body><p>Sidan finns inte. / Page not found.<br><br><a href="/bitpop-studio/">Öppna Bitpop Studio / Open Bitpop Studio</a></p>
+<body><p>Sidan finns inte. / Page not found.<br><br><a id="home" href="/bitpop-studio/">Öppna Bitpop Studio / Open Bitpop Studio</a></p>
 <script>
+// GitHub Pages serves the app in a folder; other hosts, such as Cloudflare Pages, serve it at the root.
+const home=location.hostname.endsWith('.github.io')?'/bitpop-studio/':'/'
+document.getElementById('home').href=home
 // Links to older versions, such as Bitpop-Demo-v1.8.6.html, lead to the latest one.
 // The start page is fetched anew first, so a stale cached copy cannot send the visitor back here.
 if(/\/Bitpop-Demo[^/]*$/i.test(location.pathname)){
- const home='/bitpop-studio/'
  fetch(home,{cache:'reload'}).catch(()=>{}).finally(()=>location.replace(home))
 }
 </script></body>
